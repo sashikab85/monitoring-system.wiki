@@ -2,5 +2,7 @@ Welcome to the monitoring-system wiki!
 
 Endpoints definition.
 
+![](https://github.com/sashikab85/monitoring-system/blob/main/screencapture-localhost-8080-swagger-ui-2021-05-05-11_22_47.png)
+
 
 
